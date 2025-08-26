@@ -40,7 +40,7 @@ Normalized pixel values to [0,1]
 
 Split: 80% training, 20% validation
 
-📌 Insert Figure 1: Sample dataset images (3–6 examples from each category)
+
 
 4. System Workflow
 
@@ -56,7 +56,7 @@ Dense layers classify into 3 categories.
 
 Streamlit app shows prediction + confidence.
 
-📌 Insert Figure 2: Workflow Diagram (EcoVision_Workflow_Simple.png)
+
 
 5. Entity–Relationship Diagram (ERD)
 
@@ -66,7 +66,7 @@ One User can upload many WasteImages.
 
 Each WasteImage belongs to one Category.
 
-📌 Insert Figure 3: ERD Diagram (EcoVision_ERD_Simple.png)
+
 
 6. Model Development
 
@@ -88,7 +88,7 @@ Batch size: 8
 
 Validation split: 20%
 
-📌 Insert Figure 4: Training Accuracy and Loss Plot
+
 
 Results:
 
@@ -108,7 +108,7 @@ View predicted category & confidence
 
 Get disposal suggestion
 
-📌 Insert Figure 5: Screenshot of Streamlit app running locally
+
 
 9. Discussion & Limitations
 
